@@ -1,0 +1,93 @@
+===============================================================================================
+IVD PACKAGING REPRODUCIBILITY PACKAGE: VERIFIED DETERMINISTIC REPLAY
+===============================================================================================
+Loaded Ground Truth: 275 images, 1098 physical tokens (895 unique),
+                      7261 physical characters (6058 unique within-image).
+
+--- SECTION 1: REPLICATING TABLE 3 (EXTRACTION PERFORMANCE & CER) ---
+Engine             | TP   | Inst Rec | Inst F1  | Uniq Rec | Uniq F1  | CER (Inst) | CER (Uniq)
+-----------------------------------------------------------------------------------------------
+PaddleOCR Server   | 736  | 0.6703   | 0.7897   | 0.8223   | 0.8862   | 0.2891     | 0.1552    
+PaddleOCR Mobile   | 645  | 0.5874   | 0.7330   | 0.7207   | 0.8285   | 0.3791     | 0.2610    
+EasyOCR            | 590  | 0.5373   | 0.6766   | 0.6592   | 0.7657   | 0.4094     | 0.3128    
+Tesseract 5.4      | 320  | 0.2914   | 0.4378   | 0.3575   | 0.5083   | 0.6576     | 0.5918    
+
+Field-Level Exact Recall (PaddleOCR Server, Total TP = 736):
+  * EXP: 355/418 = 84.93%
+  * REF: 177/237 = 74.68%
+  * LOT: 204/443 = 46.05%
+
+Rectangular Matched-Pair-Optimal Hungarian CER Decomposition (PaddleOCR Server):
+Total Unique Edit Cost: 940 edits on 6058 GT characters -> Unique CER = 0.1552 (15.52%)
+  * Aligned Pairs Cost (E_matched): 46 edits
+      - Pure Substitutions (S)        : 34
+      - Within-pair Deletions (D_pair) : 6
+      - Within-pair Insertions (I_pair): 6
+  * Unassigned GT Deletions (D_unmatched): 856
+  * Spurious Candidate Insertions (I_unmatched): 38
+  * Classical Form: S = 34, D = 862, I = 44 (Sum = 940)
+  * Discrepancy on matched pairs: 46/5202 = 0.88% (0.65% for substitutions alone)
+
+--- SECTION 2: CONFIGURATION 5 MUTATION & EXPLORATORY JOIN (TABLES S3B, S15) ---
+Configuration 5 (Global Confusion Correction Ablation):
+  * Candidate-Level Mutated Tokens on Frozen Predictions: 48 total (46 harmful catalog over-corrections)
+  * Historical raw-OCR trace: 49 mutations were classified against the archived 1,078-instance reference; retained-candidate classifications above use the updated 1,098-instance reference.
+  * Exact TP: 690 (net drop of 46 from baseline 736)
+  * Exact Precision: 0.9008 (690/766), Exact Recall: 0.6284 (690/1098), Exact F1: 0.7403
+
+Table S15 Exploratory Join Replication:
+  * PaddleOCR Server: Baseline TP 736 / Joined 738 | Baseline FP 30 / Joined 36
+  * PaddleOCR Mobile: Baseline TP 645 / Joined 650 | Baseline FP 17 / Joined 25
+
+--- SECTION 3: INVOICE CONTENT MATCHING & DECISION GATING REPLAY (TABLE 4) ---
+Recomputed stratum counts: Counter({'incomplete_lexical_gt': 132, 'no_full_triad_reference': 87, 'reference_covered': 56})
+Current-GT invoice strata: 56 reference-covered, 132 incomplete, 87 with no full-triad reference (REF whitespace normalized for invoice comparison only).
+Level 1 - Deterministic Decision Scoring Replay (Algorithm 1 Scoring Formulation): 550/550 scores verified.
+Level 1 - Deterministic Decision Gating Replay (Algorithm 2 Multi-Tier Gating Rules): 550/550 decisions verified (100.00%).
+Level 2 - Dynamic Algorithm 1 Candidate Ranking within Document Pools (Reference-Covered): 112/112 top-1 rows selected.
+Level 2 - Dynamic Algorithm 2 Top-1 Gating within Document Pools (Reference-Covered): 112/112 decisions matched.
+Level 2 - Dynamic Algorithm 2 Multi-Tier Gating within Document Pools (All 275 Images): 550/550 decisions matched (100.00%).
+Note on Reference Scope: 28 distinct reference triads parsed across 12 supplier paths (with author-verified pool containing 29 triads including row HA5072 / 713074 / 28/09/2027 documented in sensitivity analyses).
+Level 3 - Global Candidate Matching (Baseline 28 Parsed Triads Pool [Strict PDF Table Extraction], N=28 Triads):
+  * Reference-Covered Top-1 Row Match: 112/112 (100.00%)
+  * Reference-Covered Tier Agreement : 112/112 (100.00%)
+  * Pooled 275-Image Tier Agreement  : 550/550 (100.00%)
+Level 3 - Global Candidate Matching (Author-Verified 29 Oracle Triads Pool [Including HA5072], N=29 Triads):
+  * Reference-Covered Top-1 Row Match: 112/112 (100.00%)
+  * Reference-Covered Tier Agreement : 112/112 (100.00%)
+  * Pooled 275-Image Tier Agreement  : 550/550 (100.00%)
+  * Note: In unconstrained global pool matching, all 112 reference-covered decisions and 550 pooled cohort decisions match the archived decisions with 100.00% fidelity across both parsed and oracle reference pools.
+
+Reference-Covered Stratum (N = 56 images across 17 distinct reference triads):
+  * PaddleOCR Server: 46/56 (82.14%)
+      - Unadjusted 95% Wilson CI        : 70.16% -- 90.00%
+      - 17-Triad Cluster Bootstrap 95% CI: 63.27% -- 97.44%
+  * PaddleOCR Mobile: 44/56 (78.57%)
+      - Unadjusted 95% Wilson CI        : 66.18% -- 87.29%
+      - 17-Triad Cluster Bootstrap 95% CI: 55.10% -- 96.97%
+
+Natural Negative Control Stratum (N = 87 images without matching reference lines):
+  * PaddleOCR Server False Acceptance: 0/87 (0.00%) | 95% Wilson Upper Bound: 4.23%
+  * PaddleOCR Mobile False Acceptance: 0/87 (0.00%) | 95% Wilson Upper Bound: 4.23%
+  * Gated Subset Evaluation:
+      - Server: 0/78 (0.00%) | 95% Wilson Upper Bound: 4.69%
+      - Mobile: 0/81 (0.00%) | 95% Wilson Upper Bound: 4.53%
+
+All-Image Pooled Benchmark (N = 275 images):
+  * PaddleOCR Server: 46/275 (16.73%) Tier 1 rule-based content agreement
+  * PaddleOCR Mobile: 44/275 (16.00%) Tier 1 rule-based content agreement
+  * Uncovered Strata: 132 identifiers lacking complete lexical/full-date GT, 87 unindexed packaging captures
+
+Closed Invoice Reference Pool Audit:
+  * Total Invoice Documents: 12 (8 unique document contents across 12 supplier paths)
+  * Distinct Reference Triads: 28 automated table-parsed triads; 29 author-verified oracle triads (including HA5072 / 713074 / 28/09/2027)
+  * Distinct Catalog REFs    : 23
+  * Intake Anchors: 56 reference-covered images use invoice issue-date anchors; 219 non-covered images (132 lacking lexical/full-date GT + 87 without a full-triad reference under current-GT classification) use simulated intake anchor (2026-03-02) as a benchmark replay baseline rather than independent full-document invoice provenance reconstruction.
+
+--- SECTION 4: 25-PROXY-CLUSTER PAIRED F1 BOOTSTRAP (5,000 RESAMPLES) ---
+Paired F1 Difference (PaddleOCR Server - Mobile): 0.0567
+  * 25-Proxy-Cluster 95% Bootstrap CI: [0.0133, 0.1003] across 25 connected components (largest: 25)
+
+===============================================================================================
+BENCHMARK EVALUATIONS AND DECISION CONSISTENCY REPRODUCED WITH 100% FIDELITY ON FROZEN ARTIFACTS.
+===============================================================================================

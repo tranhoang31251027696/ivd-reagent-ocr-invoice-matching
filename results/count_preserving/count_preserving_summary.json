@@ -1,0 +1,85 @@
+{
+  "definition": "Exact greedy one-to-one token matching. Source-item preservation deduplicates extraction paths within each OCR item but retains identical values across distinct OCR items. Archived baseline deduplicates across the image. This is a measurement sensitivity, not verified physical instance detection.",
+  "engines": {
+    "paddleocr_server": {
+      "archived_global_dedup": {
+        "tp": 736,
+        "fp": 30,
+        "fn": 362,
+        "candidates": 766,
+        "precision": 0.9608355091383812,
+        "recall": 0.6703096539162113,
+        "f1": 0.7896995708154507
+      },
+      "source_item_preserving": {
+        "tp": 903,
+        "fp": 32,
+        "fn": 195,
+        "candidates": 935,
+        "precision": 0.9657754010695188,
+        "recall": 0.8224043715846995,
+        "f1": 0.8883423512051155
+      }
+    },
+    "paddleocr_mobile": {
+      "archived_global_dedup": {
+        "tp": 645,
+        "fp": 17,
+        "fn": 453,
+        "candidates": 662,
+        "precision": 0.974320241691843,
+        "recall": 0.587431693989071,
+        "f1": 0.7329545454545455
+      },
+      "source_item_preserving": {
+        "tp": 783,
+        "fp": 17,
+        "fn": 315,
+        "candidates": 800,
+        "precision": 0.97875,
+        "recall": 0.7131147540983607,
+        "f1": 0.8250790305584825
+      }
+    },
+    "easyocr": {
+      "archived_global_dedup": {
+        "tp": 590,
+        "fp": 56,
+        "fn": 508,
+        "candidates": 646,
+        "precision": 0.913312693498452,
+        "recall": 0.5373406193078324,
+        "f1": 0.676605504587156
+      },
+      "source_item_preserving": {
+        "tp": 678,
+        "fp": 58,
+        "fn": 420,
+        "candidates": 736,
+        "precision": 0.9211956521739131,
+        "recall": 0.6174863387978142,
+        "f1": 0.7393675027262814
+      }
+    },
+    "tesseract": {
+      "archived_global_dedup": {
+        "tp": 320,
+        "fp": 44,
+        "fn": 778,
+        "candidates": 364,
+        "precision": 0.8791208791208791,
+        "recall": 0.29143897996357016,
+        "f1": 0.4377564979480164
+      },
+      "source_item_preserving": {
+        "tp": 364,
+        "fp": 44,
+        "fn": 734,
+        "candidates": 408,
+        "precision": 0.8921568627450981,
+        "recall": 0.331511839708561,
+        "f1": 0.4833997343957503
+      }
+    }
+  }
+}

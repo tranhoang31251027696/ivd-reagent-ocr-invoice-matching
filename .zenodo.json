@@ -1,0 +1,31 @@
+{
+  "title": "Code and Computational Records: Retrospective OCR Evaluation and Invoice Content Matching for IVD Reagent Packaging",
+  "upload_type": "software",
+  "description": "<p>GitHub source code, reference annotations, frozen OCR predictions, parsed invoice rows, public image-ID crosswalk, deterministic evaluation scripts, and text-blur derivation code for the accompanying manuscript. The original 275 JPEG photographs used for OCR inference are not included. A separate planned Zenodo image record contains text-blurred PNG derivatives; optical inference on those derivatives may differ from the reported original-image experiment. Code is MIT licensed; derived data are CC BY-NC 4.0. No independent-machine optical replication is claimed.</p>",
+  "creators": [
+    {
+      "name": "Nguyen, Thien Bao",
+      "affiliation": "University of Economics Ho Chi Minh City (UEH), Vietnam"
+    },
+    {
+      "name": "Hoang, Bao Tran",
+      "affiliation": "University of Economics Ho Chi Minh City (UEH), Vietnam"
+    },
+    {
+      "name": "Hoang, Cong Thuy Man",
+      "affiliation": "TD Medical Equipment Co., Ltd, Vietnam"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-nc-4.0",
+  "keywords": [
+    "Optical Character Recognition",
+    "In Vitro Diagnostics",
+    "Medical Packaging",
+    "Computational Reproducibility",
+    "PaddleOCR",
+    "Information Extraction",
+    "Document Verification",
+    "Hungarian Algorithm"
+  ]
+}

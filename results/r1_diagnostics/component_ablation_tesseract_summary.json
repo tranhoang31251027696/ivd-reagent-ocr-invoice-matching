@@ -1,0 +1,32 @@
+{
+  "engine": "Tesseract",
+  "n_images": 12,
+  "seed": 20261125,
+  "scope": "paired exploratory omission pilot on one engine; 12 random selected identifiers; keyword extraction followed by the submitted fuzzy SequenceMatcher threshold 0.80 against existing reference annotations; no generalizable effect claim",
+  "variants": {
+    "full": {
+      "tp": 16,
+      "fp": 1,
+      "fn": 25,
+      "f1": 0.5517
+    },
+    "clahe": {
+      "tp": 14,
+      "fp": 0,
+      "fn": 27,
+      "f1": 0.5091
+    },
+    "bilateral": {
+      "tp": 14,
+      "fp": 0,
+      "fn": 27,
+      "f1": 0.5091
+    },
+    "unsharp": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 31,
+      "f1": 0.3922
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "scope": "Invoice-only same-item REF whitespace normalization; OCR text scores unchanged",
+  "decisions": 550,
+  "engines": {
+    "paddleocr": {
+      "old": {
+        "Tier 1": 46,
+        "Tier 3a": 151,
+        "Tier 3b": 78
+      },
+      "new": {
+        "Tier 1": 46,
+        "Tier 3a": 150,
+        "Tier 3b": 79
+      }
+    },
+    "mobile": {
+      "old": {
+        "Tier 1": 44,
+        "Tier 3a": 149,
+        "Tier 3b": 82
+      },
+      "new": {
+        "Tier 1": 53,
+        "Tier 3a": 136,
+        "Tier 3b": 86
+      }
+    }
+  },
+  "tier_changes": [
+    {
+      "engine": "paddleocr",
+      "image_id": "IMG_6821.jpg",
+      "old_tier": "Tier 3a",
+      "new_tier": "Tier 3b",
+      "old_ref": "",
+      "new_ref": "CG5023",
+      "old_lot": "422CG",
+      "new_lot": "422CG",
+      "old_invoice_ref": "CG5021",
+      "new_invoice_ref": "CG5021",
+      "new_tier1_ref_lot_exp_membership_in_gt": ""
+    },
+    {
+      "engine": "mobile",
+      "image_id": "IMG_6384.jpg",
+      "old_tier": "Tier 3a",
+      "new_tier": "Tier 1",
+      "old_ref": "",
+      "new_ref": "UC5033",
+      "old_lot": "1379UC",
+      "new_lot": "1379UC",
+      "old_invoice_ref": "UC5033",
+      "new_invoice_ref": "UC5033",
+      "new_tier1_ref_lot_exp_membership_in_gt": true
+    },
+    {
+      "engine": "mobile",
+      "image_id": "IMG_6389.jpg",
+      "old_tier": "Tier 3a",
+      "new_tier": "Tier 1",
+      "old_ref": "",
+      "new_ref": "UC5033",
+      "old_lot": "1379UC",
+      "new_lot": "1379UC",
+      "old_invoice_ref": "UC5033",
+      "new_invoice_ref": "UC5033",
+      "new_tier1_ref_lot_exp_membership_in_gt": true
+    },
+    {
+      "engine": "mobile",
+      "image_id": "IMG_6402.jpg",
+      "old_tier": "Tier 3a",
+      "new_tier": "Tier 1",
+      "old_ref": "",
+      "new_ref": "UC5033",
+      "old_lot": "1379UC",
+      "new_lot": "1379UC",
+      "old_invoice_ref": "UC5033",
+      "new_invoice_ref": "UC5033",
+      "new_tier1_ref_lot_exp_membership_in_gt": true
+    },
+    {
+      "engine": "mobile",
+      "image_id": "IMG_6403.jpg",
+      "old_tier": "Tier 3a",
+      "new_tier": "Tier 1",
+      "old_ref": "",
+      "new_ref": "UC5034",
+      "old_lot": "1402UC",
+      "new_lot": "1402UC",
+      "old_invoice_ref": "UC5034",
+      "new_invoice_ref": "UC5034",
+      "new_tier1_ref_lot_exp_membership_in_gt": true
+    },
+    {
+      "engine": "mobile",
+      "image_id": "IMG_6421.jpg",
+      "old_tier": "Tier 3a",
+      "new_tier": "Tier 1",
+      "old_ref": "",
+      "new_ref": "UC5034",
+      "old_lot": "1402UC",
+      "new_lot": "1402UC",
+      "old_invoice_ref": "UC5034",
+      "new_invoice_ref": "UC5034",
+      "new_tier1_ref_lot_exp_membership_in_gt": true
+    },
+    {
+      "engine": "mobile",
+      "image_id": "IMG_6422.jpg",
+      "old_tier": "Tier 3a",
+      "new_tier": "Tier 1",
+      "old_ref": "",
+      "new_ref": "UC5034",
+      "old_lot": "1380UC",
+      "new_lot": "1380UC",
+      "old_invoice_ref": "UC5034",
+      "new_invoice_ref": "UC5034",
+      "new_tier1_ref_lot_exp_membership_in_gt": true
+    },
+    {
+      "engine": "mobile",
+      "image_id": "IMG_6426.jpg",
+      "old_tier": "Tier 3a",
+      "new_tier": "Tier 1",
+      "old_ref": "",
+      "new_ref": "UC5034",
+      "old_lot": "1380UC",
+      "new_lot": "1380UC",
+      "old_invoice_ref": "UC5034",
+      "new_invoice_ref": "UC5034",
+      "new_tier1_ref_lot_exp_membership_in_gt": true
+    },
+    {
+      "engine": "mobile",
+      "image_id": "IMG_6429.jpg",
+      "old_tier": "Tier 3a",
+      "new_tier": "Tier 1",
+      "old_ref": "",
+      "new_ref": "UC5034",
+      "old_lot": "1380UC",
+      "new_lot": "1380UC",
+      "old_invoice_ref": "UC5034",
+      "new_invoice_ref": "UC5034",
+      "new_tier1_ref_lot_exp_membership_in_gt": true
+    },
+    {
+      "engine": "mobile",
+      "image_id": "IMG_6437.jpg",
+      "old_tier": "Tier 3b",
+      "new_tier": "Tier 1",
+      "old_ref": "UC503",
+      "new_ref": "UC5034",
+      "old_lot": "1380UC",
+      "new_lot": "1380UC",
+      "old_invoice_ref": "UC5034",
+      "new_invoice_ref": "UC5034",
+      "new_tier1_ref_lot_exp_membership_in_gt": true
+    },
+    {
+      "engine": "mobile",
+      "image_id": "IMG_6820.jpg",
+      "old_tier": "Tier 3a",
+      "new_tier": "Tier 3b",
+      "old_ref": "",
+      "new_ref": "CG5023",
+      "old_lot": "422CG",
+      "new_lot": "422CG",
+      "old_invoice_ref": "CG5021",
+      "new_invoice_ref": "CG5021",
+      "new_tier1_ref_lot_exp_membership_in_gt": ""
+    },
+    {
+      "engine": "mobile",
+      "image_id": "IMG_6821.jpg",
+      "old_tier": "Tier 3a",
+      "new_tier": "Tier 3b",
+      "old_ref": "",
+      "new_ref": "CG5023",
+      "old_lot": "422CG",
+      "new_lot": "422CG",
+      "old_invoice_ref": "CG5021",
+      "new_invoice_ref": "CG5021",
+      "new_tier1_ref_lot_exp_membership_in_gt": ""
+    },
+    {
+      "engine": "mobile",
+      "image_id": "IMG_6827.jpg",
+      "old_tier": "Tier 3a",
+      "new_tier": "Tier 3b",
+      "old_ref": "",
+      "new_ref": "CG5023",
+      "old_lot": "422CG",
+      "new_lot": "422CG",
+      "old_invoice_ref": "CG5021",
+      "new_invoice_ref": "CG5021",
+      "new_tier1_ref_lot_exp_membership_in_gt": ""
+    },
+    {
+      "engine": "mobile",
+      "image_id": "IMG_6828.jpg",
+      "old_tier": "Tier 3a",
+      "new_tier": "Tier 3b",
+      "old_ref": "",
+      "new_ref": "CG5023",
+      "old_lot": "422CG",
+      "new_lot": "422CG",
+      "old_invoice_ref": "CG5021",
+      "new_invoice_ref": "CG5021",
+      "new_tier1_ref_lot_exp_membership_in_gt": ""
+    },
+    {
+      "engine": "mobile",
+      "image_id": "IMG_6837.jpg",
+      "old_tier": "Tier 3a",
+      "new_tier": "Tier 3b",
+      "old_ref": "",
+      "new_ref": "CG5023",
+      "old_lot": "422CG",
+      "new_lot": "422CG",
+      "old_invoice_ref": "CG5021",
+      "new_invoice_ref": "CG5021",
+      "new_tier1_ref_lot_exp_membership_in_gt": ""
+    }
+  ]
+}

@@ -1,0 +1,866 @@
+{
+  "summary": {
+    "images_datamatrix": 122,
+    "lot_present": 122,
+    "exp_valid": 122,
+    "lot_exact_symbols": 121,
+    "exp_exact_symbols": 120,
+    "images_both_exact": 120
+  },
+  "cases": [
+    {
+      "image": "IMG_6274.jpg",
+      "lot": "1811UN",
+      "exp": "2029-04-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6286.jpg",
+      "lot": "8874MS",
+      "exp": "2028-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6291.jpg",
+      "lot": "8874MS",
+      "exp": "2028-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6292.jpg",
+      "lot": "8874MS",
+      "exp": "2028-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6293.jpg",
+      "lot": "8874MS",
+      "exp": "2028-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6294.jpg",
+      "lot": "8874MS",
+      "exp": "2028-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6295.jpg",
+      "lot": "8874MS",
+      "exp": "2028-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6296.jpg",
+      "lot": "8874MS",
+      "exp": "2028-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6297.jpg",
+      "lot": "734LPC",
+      "exp": "2027-08-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6301.jpg",
+      "lot": "734LPC",
+      "exp": "2027-08-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6302.jpg",
+      "lot": "734LPC",
+      "exp": "2027-08-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6303.jpg",
+      "lot": "734LPC",
+      "exp": "2027-08-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6305.jpg",
+      "lot": "734LPC",
+      "exp": "2027-08-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6309.jpg",
+      "lot": "8797MS",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6315.jpg",
+      "lot": "8797MS",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6316.jpg",
+      "lot": "8797MS",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6317.jpg",
+      "lot": "8797MS",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6318.jpg",
+      "lot": "8797MS",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6322.jpg",
+      "lot": "2543EC",
+      "exp": "2028-07-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6323.jpg",
+      "lot": "2543EC",
+      "exp": "2028-07-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6336.jpg",
+      "lot": "1446UE",
+      "exp": "2029-02-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6352.jpg",
+      "lot": "8872MS",
+      "exp": "2028-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6357.jpg",
+      "lot": "8872MS",
+      "exp": "2028-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6358.jpg",
+      "lot": "8872MS",
+      "exp": "2028-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6364.jpg",
+      "lot": "3066CH",
+      "exp": "2027-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6365.jpg",
+      "lot": "3066CH",
+      "exp": "2027-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6371.jpg",
+      "lot": "3066CH",
+      "exp": "2027-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6373.jpg",
+      "lot": "3066CH",
+      "exp": "2027-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6384.jpg",
+      "lot": "1379UC",
+      "exp": "2026-11-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6389.jpg",
+      "lot": "1379UC",
+      "exp": "2026-11-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6402.jpg",
+      "lot": "1379UC",
+      "exp": "2026-11-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6421.jpg",
+      "lot": "1402UC",
+      "exp": "2026-11-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6422.jpg",
+      "lot": "1380UC",
+      "exp": "2026-05-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6429.jpg",
+      "lot": "1380UC",
+      "exp": "2026-05-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6438.jpg",
+      "lot": "2463EC",
+      "exp": "2027-09-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6455.jpg",
+      "lot": "2341EC",
+      "exp": "2026-11-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6457.jpg",
+      "lot": "2341EC",
+      "exp": "2026-11-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6475.jpg",
+      "lot": "2527EC",
+      "exp": "2027-11-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6476.jpg",
+      "lot": "2527EC",
+      "exp": "2027-11-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6497.jpg",
+      "lot": "1429UC",
+      "exp": "2029-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6516.jpg",
+      "lot": "1434UC",
+      "exp": "2029-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6533.jpg",
+      "lot": "1395UC",
+      "exp": "2029-05-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6552.jpg",
+      "lot": "1376UC",
+      "exp": "2028-09-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6571.jpg",
+      "lot": "735LPC",
+      "exp": "2027-08-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6577.jpg",
+      "lot": "735LPC",
+      "exp": "2027-08-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6578.jpg",
+      "lot": "735LPC",
+      "exp": "2027-08-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6588.jpg",
+      "lot": "735LPC",
+      "exp": "2027-08-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6589.jpg",
+      "lot": "8627MS",
+      "exp": "2027-02-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6590.jpg",
+      "lot": "8627MS",
+      "exp": "2027-02-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6597.jpg",
+      "lot": "8627MS",
+      "exp": "2027-02-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6598.jpg",
+      "lot": "8627MS",
+      "exp": "2027-02-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6599.jpg",
+      "lot": "8627MS",
+      "exp": "2027-02-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6610.jpg",
+      "lot": "2464EC",
+      "exp": "2027-09-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6632.jpg",
+      "lot": "3148CH",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6639.jpg",
+      "lot": "3148CH",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6640.jpg",
+      "lot": "3148CH",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6642.jpg",
+      "lot": "3148CH",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6651.jpg",
+      "lot": "3148CH",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6652.jpg",
+      "lot": "3148CH",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6653.jpg",
+      "lot": "1749UN",
+      "exp": "2028-06-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6677.jpg",
+      "lot": "1439UE",
+      "exp": "2028-11-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6702.jpg",
+      "lot": "2545EC",
+      "exp": "2028-07-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6728.jpg",
+      "lot": "8876MS",
+      "exp": "2028-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6736.jpg",
+      "lot": "8876MS",
+      "exp": "2028-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6737.jpg",
+      "lot": "8876MS",
+      "exp": "2028-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6738.jpg",
+      "lot": "8876MS",
+      "exp": "2028-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6739.jpg",
+      "lot": "8876MS",
+      "exp": "2028-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6749.jpg",
+      "lot": "8876MS",
+      "exp": "2028-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6750.jpg",
+      "lot": "8876MS",
+      "exp": "2028-03-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6751.jpg",
+      "lot": "8801MS",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6759.jpg",
+      "lot": "8801MS",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6760.jpg",
+      "lot": "8801MS",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6761.jpg",
+      "lot": "8801MS",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6762.jpg",
+      "lot": "8801MS",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6763.jpg",
+      "lot": "8801MS",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6774.jpg",
+      "lot": "8801MS",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6775.jpg",
+      "lot": "8801MS",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6776.jpg",
+      "lot": "3150CH",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6777.jpg",
+      "lot": "3150CH",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6783.jpg",
+      "lot": "3150CH",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6784.jpg",
+      "lot": "3150CH",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6785.jpg",
+      "lot": "3150CH",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6786.jpg",
+      "lot": "3150CH",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6797.jpg",
+      "lot": "3150CH",
+      "exp": "2027-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6798.jpg",
+      "lot": "3068CH",
+      "exp": "2027-04-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6799.jpg",
+      "lot": "3068CH",
+      "exp": "2027-04-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6806.jpg",
+      "lot": "3068CH",
+      "exp": "2027-04-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6807.jpg",
+      "lot": "3068CH",
+      "exp": "2027-04-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6808.jpg",
+      "lot": "3068CH",
+      "exp": "2027-04-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6819.jpg",
+      "lot": "3068CH",
+      "exp": "2027-04-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6820.jpg",
+      "lot": "422CG",
+      "exp": "2026-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6821.jpg",
+      "lot": "422CG",
+      "exp": "2026-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6827.jpg",
+      "lot": "422CG",
+      "exp": "2026-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6828.jpg",
+      "lot": "422CG",
+      "exp": "2026-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6837.jpg",
+      "lot": "422CG",
+      "exp": "2026-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6839.jpg",
+      "lot": "426CG",
+      "exp": "2027-05-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6847.jpg",
+      "lot": "426CG",
+      "exp": "2027-05-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6848.jpg",
+      "lot": "426CG",
+      "exp": "2027-05-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6849.jpg",
+      "lot": "426CG",
+      "exp": "2027-05-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6860.jpg",
+      "lot": "426CG",
+      "exp": "2027-05-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6862.jpg",
+      "lot": "431CG",
+      "exp": "2027-07-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6864.jpg",
+      "lot": "431CG",
+      "exp": "2027-07-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6885.jpg",
+      "lot": "431CG",
+      "exp": "2027-07-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6886.jpg",
+      "lot": "3097CH",
+      "exp": "2026-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6887.jpg",
+      "lot": "3097CH",
+      "exp": "2026-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6894.jpg",
+      "lot": "3097CH",
+      "exp": "2026-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6895.jpg",
+      "lot": "3097CH",
+      "exp": "2026-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6897.jpg",
+      "lot": "3097CH",
+      "exp": "2026-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6906.jpg",
+      "lot": "3097CH",
+      "exp": "2026-10-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6909.jpg",
+      "lot": "736LPC",
+      "exp": "2027-08-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6910.jpg",
+      "lot": "736LPC",
+      "exp": "2027-08-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6916.jpg",
+      "lot": "736LPC",
+      "exp": "2027-08-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6917.jpg",
+      "lot": "736LPC",
+      "exp": "2027-08-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6918.jpg",
+      "lot": "736LPC",
+      "exp": "2027-08-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6930.jpg",
+      "lot": "736LPC",
+      "exp": "2027-08-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6932.jpg",
+      "lot": "430CG",
+      "exp": "2027-07-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6933.jpg",
+      "lot": "430CG",
+      "exp": "2027-07-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6934.jpg",
+      "lot": "430CG",
+      "exp": "2027-07-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6939.jpg",
+      "lot": "430CG",
+      "exp": "2027-07-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6942.jpg",
+      "lot": "430CG",
+      "exp": "2027-07-28",
+      "lot_exact": true,
+      "exp_exact": true
+    },
+    {
+      "image": "IMG_6943.jpg",
+      "lot": "430CG",
+      "exp": "2027-07-28",
+      "lot_exact": false,
+      "exp_exact": false
+    },
+    {
+      "image": "IMG_6955.jpg",
+      "lot": "430CG",
+      "exp": "2027-07-28",
+      "lot_exact": true,
+      "exp_exact": false
+    }
+  ]
+}

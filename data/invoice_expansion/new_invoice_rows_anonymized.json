@@ -1,0 +1,253 @@
+{
+  "documents": [
+    {
+      "document_id": "new_invoice_doc_01",
+      "source_sha256": "f3faa7c10d38606e1a859edece21d039008b92a3d643de4ec08927b9c9b5eb5c",
+      "invoice_date": "2026-01-14",
+      "rows": [
+        {
+          "ref": "UC5033",
+          "lot": "1379UC",
+          "exp": "28/11/2026",
+          "page": 1
+        },
+        {
+          "ref": "UC5034",
+          "lot": "1402UC",
+          "exp": "28/11/2026",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "document_id": "new_invoice_doc_02",
+      "source_sha256": "e5d192cee498db5cdb5441bb11760b1acef34134898234adb055a752b75a9c1f",
+      "invoice_date": "2026-01-26",
+      "rows": [
+        {
+          "ref": "RQ9151",
+          "lot": "CYCLE14B",
+          "exp": "28/11/2027",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "document_id": "new_invoice_doc_03",
+      "source_sha256": "30e68c13dc104218759b596adfa8709255545aa917e6ca1f93f5c5e19e0ba13c",
+      "invoice_date": "2026-01-26",
+      "rows": [
+        {
+          "ref": "LE2661",
+          "lot": "3097CH",
+          "exp": "28/10/2026",
+          "page": 1
+        },
+        {
+          "ref": "LE2662",
+          "lot": "3066CH",
+          "exp": "28/03/2027",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "document_id": "new_invoice_doc_04",
+      "source_sha256": "cefc74781ff4f770f4f71862e046d951b0f911e34922eae877905c50883439bc",
+      "invoice_date": "2026-01-27",
+      "rows": [
+        {
+          "ref": "LE2662",
+          "lot": "3066CH",
+          "exp": "28/03/2027",
+          "page": 1
+        },
+        {
+          "ref": "LE2663",
+          "lot": "3068CH",
+          "exp": "28/04/2027",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "document_id": "new_invoice_doc_05",
+      "source_sha256": "df4013843c9e821e53350797a360a60038062f6b825f5ced5e987f69b27f6c9a",
+      "invoice_date": "2026-02-09",
+      "rows": [
+        {
+          "ref": "IA3109",
+          "lot": "2341EC",
+          "exp": "28/11/2026",
+          "page": 1
+        },
+        {
+          "ref": "IA3110",
+          "lot": "2527EC",
+          "exp": "28/11/2027",
+          "page": 1
+        },
+        {
+          "ref": "IA3111",
+          "lot": "2464EC",
+          "exp": "28/09/2027",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "document_id": "new_invoice_doc_06",
+      "source_sha256": "29c0d4ce5b44e76b26ba4b537adde64ec1fa4558ff206318f36765d77fb59ec1",
+      "invoice_date": "2026-03-10",
+      "rows": [
+        {
+          "ref": "AU2352",
+          "lot": "1328UC",
+          "exp": "28/04/2028",
+          "page": 1
+        },
+        {
+          "ref": "AU2353",
+          "lot": "1272UC",
+          "exp": "28/04/2027",
+          "page": 1
+        },
+        {
+          "ref": "PS2682",
+          "lot": "734LPC",
+          "exp": "28/08/2027",
+          "page": 1
+        },
+        {
+          "ref": "PS2683",
+          "lot": "735LPC",
+          "exp": "28/08/2027",
+          "page": 1
+        },
+        {
+          "ref": "RQ9140B",
+          "lot": "CYCLE19",
+          "exp": "28/06/2026",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "document_id": "new_invoice_doc_07",
+      "source_sha256": "2279292a3a9cd342e35c027142bf94e8aacc1a27338a0c39c9c6e749eac0071d",
+      "invoice_date": "2026-03-23",
+      "rows": [
+        {
+          "ref": "IA3109",
+          "lot": "2341EC",
+          "exp": "28/11/2026",
+          "page": 1
+        },
+        {
+          "ref": "IA3110",
+          "lot": "2527EC",
+          "exp": "28/11/2027",
+          "page": 1
+        },
+        {
+          "ref": "IA3111",
+          "lot": "2464EC",
+          "exp": "28/09/2027",
+          "page": 1
+        },
+        {
+          "ref": "AU2352",
+          "lot": "1301UC",
+          "exp": "28/10/2027",
+          "page": 1
+        },
+        {
+          "ref": "AU2353",
+          "lot": "1306UC",
+          "exp": "28/10/2027",
+          "page": 2
+        },
+        {
+          "ref": "LE2662",
+          "lot": "3066CH",
+          "exp": "28/03/2027",
+          "page": 2
+        },
+        {
+          "ref": "LE2663",
+          "lot": "3068CH",
+          "exp": "28/04/2027",
+          "page": 2
+        },
+        {
+          "ref": "PS2682",
+          "lot": "734LPC",
+          "exp": "28/08/2027",
+          "page": 2
+        },
+        {
+          "ref": "PS2683",
+          "lot": "735LPC",
+          "exp": "28/08/2027",
+          "page": 3
+        },
+        {
+          "ref": "PS2684",
+          "lot": "736LPC",
+          "exp": "28/08/2027",
+          "page": 3
+        },
+        {
+          "ref": "PS2682",
+          "lot": "701LPC",
+          "exp": "28/06/2026",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "document_id": "new_invoice_doc_08",
+      "source_sha256": "98430101c46ac0b8f3a5b60da14c141eba9666972ec19ce561c1a1f71fa41e21",
+      "invoice_date": "2026-03-23",
+      "rows": [
+        {
+          "ref": "HN1530",
+          "lot": "1811UN",
+          "exp": "28/04/2029",
+          "page": 1
+        },
+        {
+          "ref": "HE1532",
+          "lot": "1446UE",
+          "exp": "28/02/2029",
+          "page": 1
+        },
+        {
+          "ref": "HM5162",
+          "lot": "836211",
+          "exp": "25/05/2026",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "document_id": "new_invoice_doc_09",
+      "source_sha256": "c41960dab9e9e24cb4061e34e8f27f564d320aad85086eb2152e6c20e5dc65ea",
+      "invoice_date": "2026-03-03",
+      "rows": [
+        {
+          "ref": "AU2353",
+          "lot": "1376UC",
+          "exp": "28/09/2028",
+          "page": 1
+        },
+        {
+          "ref": "AU2352",
+          "lot": "1395UC",
+          "exp": "28/05/2029",
+          "page": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "old_rows": 29,
+  "expanded_rows": 60,
+  "old_unique_triads": 28,
+  "expanded_unique_triads": 37,
+  "old_strata": {
+    "reference_covered": 56,
+    "incomplete_lexical_gt": 132,
+    "no_full_triad_reference": 87
+  },
+  "expanded_strata": {
+    "reference_covered": 65,
+    "incomplete_lexical_gt": 132,
+    "no_full_triad_reference": 78
+  },
+  "newly_covered_images": [
+    "IMG_6533.jpg",
+    "IMG_6610.jpg",
+    "IMG_6909.jpg",
+    "IMG_6910.jpg",
+    "IMG_6916.jpg",
+    "IMG_6917.jpg",
+    "IMG_6918.jpg",
+    "IMG_6930.jpg",
+    "IMG_6931.jpg"
+  ],
+  "engines": {
+    "paddleocr": {
+      "old_tiers": {
+        "Tier 1": 46,
+        "Tier 3a": 151,
+        "Tier 3b": 78
+      },
+      "expanded_tiers": {
+        "Tier 1": 55,
+        "Tier 3a": 151,
+        "Tier 3b": 69
+      },
+      "old_space_tiers": {
+        "Tier 1": 46,
+        "Tier 3a": 150,
+        "Tier 3b": 79
+      },
+      "expanded_space_tiers": {
+        "Tier 1": 55,
+        "Tier 3a": 150,
+        "Tier 3b": 70
+      },
+      "tier_changes": 9
+    },
+    "mobile": {
+      "old_tiers": {
+        "Tier 1": 44,
+        "Tier 3a": 149,
+        "Tier 3b": 82
+      },
+      "expanded_tiers": {
+        "Tier 1": 53,
+        "Tier 3a": 149,
+        "Tier 3b": 73
+      },
+      "old_space_tiers": {
+        "Tier 1": 53,
+        "Tier 3a": 136,
+        "Tier 3b": 86
+      },
+      "expanded_space_tiers": {
+        "Tier 1": 62,
+        "Tier 3a": 136,
+        "Tier 3b": 77
+      },
+      "tier_changes": 9
+    }
+  }
+}

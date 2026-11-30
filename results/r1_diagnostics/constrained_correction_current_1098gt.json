@@ -1,0 +1,38 @@
+{
+  "reference_instances": 1098,
+  "note": "The archived strict rule made no OCR candidate changes. Its old F1 values used the superseded 1078-instance reference. Unchanged frozen predictions scored by the current Table 3 matcher equal the current Table 3 baselines; this does not test a wider correction rule.",
+  "engines": {
+    "paddleocr_server": {
+      "baseline_tp": 736,
+      "baseline_fp": 30,
+      "baseline_fn": 362,
+      "baseline_exact_f1": 0.7897,
+      "strict_rule_changes_in_archived_run": 0,
+      "strict_rule_exact_f1_on_current_reference": 0.7897
+    },
+    "paddleocr_mobile": {
+      "baseline_tp": 645,
+      "baseline_fp": 17,
+      "baseline_fn": 453,
+      "baseline_exact_f1": 0.733,
+      "strict_rule_changes_in_archived_run": 0,
+      "strict_rule_exact_f1_on_current_reference": 0.733
+    },
+    "easyocr": {
+      "baseline_tp": 590,
+      "baseline_fp": 56,
+      "baseline_fn": 508,
+      "baseline_exact_f1": 0.6766,
+      "strict_rule_changes_in_archived_run": 0,
+      "strict_rule_exact_f1_on_current_reference": 0.6766
+    },
+    "tesseract": {
+      "baseline_tp": 320,
+      "baseline_fp": 44,
+      "baseline_fn": 778,
+      "baseline_exact_f1": 0.4378,
+      "strict_rule_changes_in_archived_run": 0,
+      "strict_rule_exact_f1_on_current_reference": 0.4378
+    }
+  }
+}

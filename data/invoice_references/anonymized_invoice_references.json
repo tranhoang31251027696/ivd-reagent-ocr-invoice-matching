@@ -1,0 +1,396 @@
+{
+  "version": "ANONYMIZED_IVD_INVOICE_REFERENCE_V2",
+  "description": "Anonymized reference triads from 8 distinct PDF invoice contents across 12 supplier paths, explicitly distinguishing automated tabular parser recovery (28 distinct triads, 55 row occurrences) from author-verified oracle annotation (29 distinct triads, 58 row occurrences, including HA5072).",
+  "total_documents": 12,
+  "documents": {
+    "invoice_doc_01.pdf": [
+      {
+        "ref": "CG5021",
+        "lot": "412CG",
+        "exp": "28/05/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "CG5022",
+        "lot": "413CG",
+        "exp": "28/05/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "HA5072",
+        "lot": "713074",
+        "exp": "28/09/2027",
+        "provenance": "author_verified_oracle",
+        "parser_note": "Omitted by automated tabular parser due to cell formatting; verified by authors from invoice scan."
+      },
+      {
+        "ref": "HN1530",
+        "lot": "1749UN",
+        "exp": "28/06/2028",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "HE1532",
+        "lot": "1439UE",
+        "exp": "28/11/2028",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "LE2661",
+        "lot": "3097CH",
+        "exp": "28/10/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "LE2662",
+        "lot": "3099",
+        "exp": "28/10/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "LE2663",
+        "lot": "3069CH",
+        "exp": "28/10/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "RQ9164",
+        "lot": "CYCLE12A",
+        "exp": "28/10/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "RQ9134",
+        "lot": "CYCLE17B",
+        "exp": "28/08/2026",
+        "provenance": "table_parser_recovered"
+      }
+    ],
+    "invoice_doc_02.pdf": [
+      {
+        "ref": "PS2682",
+        "lot": "734LPC",
+        "exp": "28/08/2027",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "PS2683",
+        "lot": "735LPC",
+        "exp": "28/08/2027",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "LE2663",
+        "lot": "3068CH",
+        "exp": "28/04/2027",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "LE2662",
+        "lot": "3066CH",
+        "exp": "28/03/2027",
+        "provenance": "table_parser_recovered"
+      }
+    ],
+    "invoice_doc_03.pdf": [
+      {
+        "ref": "CG5021",
+        "lot": "412CG",
+        "exp": "28/05/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "CG5022",
+        "lot": "413CG",
+        "exp": "28/05/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "HA5072",
+        "lot": "713074",
+        "exp": "28/09/2027",
+        "provenance": "author_verified_oracle",
+        "parser_note": "Omitted by automated tabular parser due to cell formatting; verified by authors from invoice scan."
+      },
+      {
+        "ref": "HN1530",
+        "lot": "1749UN",
+        "exp": "28/06/2028",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "HE1532",
+        "lot": "1439UE",
+        "exp": "28/11/2028",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "LE2661",
+        "lot": "3097CH",
+        "exp": "28/10/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "LE2662",
+        "lot": "3099",
+        "exp": "28/10/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "LE2663",
+        "lot": "3069CH",
+        "exp": "28/10/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "RQ9164",
+        "lot": "CYCLE12A",
+        "exp": "28/10/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "RQ9134",
+        "lot": "CYCLE17B",
+        "exp": "28/08/2026",
+        "provenance": "table_parser_recovered"
+      }
+    ],
+    "invoice_doc_04.pdf": [
+      {
+        "ref": "IA3109",
+        "lot": "2341EC",
+        "exp": "28/11/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "IA3110",
+        "lot": "2527EC",
+        "exp": "28/11/2027",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "IA3111",
+        "lot": "2545EC",
+        "exp": "28/07/2028",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "CQ3259",
+        "lot": "760184",
+        "exp": "28/02/2029",
+        "provenance": "table_parser_recovered"
+      }
+    ],
+    "invoice_doc_05.pdf": [
+      {
+        "ref": "UC5033",
+        "lot": "1379UC",
+        "exp": "28/11/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "UC5034",
+        "lot": "1402UC",
+        "exp": "28/11/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "PS2682",
+        "lot": "701LPC",
+        "exp": "28/06/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "PS2684",
+        "lot": "712LPC",
+        "exp": "28/02/2027",
+        "provenance": "table_parser_recovered"
+      }
+    ],
+    "invoice_doc_06.pdf": [
+      {
+        "ref": "UC5033",
+        "lot": "1379UC",
+        "exp": "28/11/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "UC5034",
+        "lot": "1380UC",
+        "exp": "28/05/2026",
+        "provenance": "table_parser_recovered"
+      }
+    ],
+    "invoice_doc_07.pdf": [
+      {
+        "ref": "UC5033",
+        "lot": "1379UC",
+        "exp": "28/11/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "UC5034",
+        "lot": "1402UC",
+        "exp": "28/11/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "PS2682",
+        "lot": "701LPC",
+        "exp": "28/06/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "PS2684",
+        "lot": "712LPC",
+        "exp": "28/02/2027",
+        "provenance": "table_parser_recovered"
+      }
+    ],
+    "invoice_doc_08.pdf": [
+      {
+        "ref": "PS2682",
+        "lot": "734LPC",
+        "exp": "28/08/2027",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "PS2683",
+        "lot": "735LPC",
+        "exp": "28/08/2027",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "LE2663",
+        "lot": "3068CH",
+        "exp": "28/04/2027",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "LE2662",
+        "lot": "3066CH",
+        "exp": "28/03/2027",
+        "provenance": "table_parser_recovered"
+      }
+    ],
+    "invoice_doc_09.pdf": [
+      {
+        "ref": "MSS5024",
+        "lot": "8872MS",
+        "exp": "28/03/2028",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "MSS5026",
+        "lot": "8630MS",
+        "exp": "28/02/2027",
+        "provenance": "table_parser_recovered"
+      }
+    ],
+    "invoice_doc_10.pdf": [
+      {
+        "ref": "CG5021",
+        "lot": "412CG",
+        "exp": "28/05/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "CG5022",
+        "lot": "413CG",
+        "exp": "28/05/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "HA5072",
+        "lot": "713074",
+        "exp": "28/09/2027",
+        "provenance": "author_verified_oracle",
+        "parser_note": "Omitted by automated tabular parser due to cell formatting; verified by authors from invoice scan."
+      },
+      {
+        "ref": "HN1530",
+        "lot": "1749UN",
+        "exp": "28/06/2028",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "HE1532",
+        "lot": "1439UE",
+        "exp": "28/11/2028",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "LE2661",
+        "lot": "3097CH",
+        "exp": "28/10/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "LE2662",
+        "lot": "3099",
+        "exp": "28/10/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "LE2663",
+        "lot": "3069CH",
+        "exp": "28/10/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "RQ9164",
+        "lot": "CYCLE12A",
+        "exp": "28/10/2026",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "RQ9134",
+        "lot": "CYCLE17B",
+        "exp": "28/08/2026",
+        "provenance": "table_parser_recovered"
+      }
+    ],
+    "invoice_doc_11.pdf": [
+      {
+        "ref": "HN1530",
+        "lot": "1811UN",
+        "exp": "28/04/2029",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "HE1532",
+        "lot": "1446UE",
+        "exp": "28/02/2029",
+        "provenance": "table_parser_recovered"
+      }
+    ],
+    "invoice_doc_12.pdf": [
+      {
+        "ref": "AU2353",
+        "lot": "1376UC",
+        "exp": "28/09/2028",
+        "provenance": "table_parser_recovered"
+      },
+      {
+        "ref": "AU2352",
+        "lot": "1301UC",
+        "exp": "28/10/2027",
+        "provenance": "table_parser_recovered"
+      }
+    ]
+  },
+  "pools_summary": {
+    "baseline_parser_recovered": {
+      "distinct_triads": 28,
+      "row_occurrences": 55,
+      "provenance_tag": "table_parser_recovered",
+      "description": "Strict automated PDF table parser extraction (Supplement Table S3/S4)."
+    },
+    "author_verified_oracle": {
+      "distinct_triads": 29,
+      "row_occurrences": 58,
+      "provenance_tag": "author_verified_oracle",
+      "description": "Author-verified reference pool including row HA5072/713074/28/09/2027 missed by table parser."
+    }
+  }
+}

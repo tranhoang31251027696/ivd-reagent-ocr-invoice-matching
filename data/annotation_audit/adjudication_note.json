@@ -1,0 +1,20 @@
+{
+  "scope": "50 public image IDs, 205 author-supplied boxes",
+  "initial_disagreements_observed_before_last_author_corrections": [
+    {
+      "image_id": "IMG_102.jpg",
+      "box_id": 3,
+      "author_before": "2020-05",
+      "annotator2": "2029-05"
+    },
+    {
+      "image_id": "IMG_109.jpg",
+      "box_id": 1,
+      "author_before": "ps2683",
+      "annotator2": "PS2683"
+    }
+  ],
+  "initial_exact_matches_reconstructed": 203,
+  "final_exact_matches": 205,
+  "caveat": "The earlier author values were observed during the workspace audit; an immutable initial-GT file was not supplied with the 50-image export. Final agreement is after correction."
+}

@@ -1,0 +1,69 @@
+{
+  "summary": [
+    {
+      "engine": "paddleocr_server",
+      "changes": 0,
+      "baseline": {
+        "tp": 729,
+        "fp": 37,
+        "fn": 349
+      },
+      "constrained": {
+        "tp": 729,
+        "fp": 37,
+        "fn": 349
+      },
+      "f1_baseline": 0.7906724511930586,
+      "f1_constrained": 0.7906724511930586
+    },
+    {
+      "engine": "paddleocr_mobile",
+      "changes": 0,
+      "baseline": {
+        "tp": 634,
+        "fp": 28,
+        "fn": 444
+      },
+      "constrained": {
+        "tp": 634,
+        "fp": 28,
+        "fn": 444
+      },
+      "f1_baseline": 0.728735632183908,
+      "f1_constrained": 0.728735632183908
+    },
+    {
+      "engine": "easyocr",
+      "changes": 0,
+      "baseline": {
+        "tp": 583,
+        "fp": 63,
+        "fn": 495
+      },
+      "constrained": {
+        "tp": 583,
+        "fp": 63,
+        "fn": 495
+      },
+      "f1_baseline": 0.6763341067285383,
+      "f1_constrained": 0.6763341067285383
+    },
+    {
+      "engine": "tesseract",
+      "changes": 0,
+      "baseline": {
+        "tp": 315,
+        "fp": 49,
+        "fn": 763
+      },
+      "constrained": {
+        "tp": 315,
+        "fp": 49,
+        "fn": 763
+      },
+      "f1_baseline": 0.4368932038834951,
+      "f1_constrained": 0.4368932038834951
+    }
+  ],
+  "changes": []
+}

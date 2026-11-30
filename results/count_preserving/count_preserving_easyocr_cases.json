@@ -1,0 +1,4402 @@
+[
+  {
+    "image_id": "IMG_6274.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6275.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5
+    }
+  },
+  {
+    "image_id": "IMG_6282.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6283.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6286.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6291.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6292.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6293.jpg",
+    "gt_instances": 6,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6294.jpg",
+    "gt_instances": 8,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 4
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6295.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6296.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6297.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6301.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6302.jpg",
+    "gt_instances": 6,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6303.jpg",
+    "gt_instances": 6,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6304.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6305.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6309.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6314.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6315.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 5,
+    "preserved_candidates": 6,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 1,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6316.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6317.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 6,
+    "preserved_candidates": 7,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 2,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 2,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6318.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6321.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6322.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6323.jpg",
+    "gt_instances": 6,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 6
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 6
+    }
+  },
+  {
+    "image_id": "IMG_6330.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6331.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6332.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6335.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6336.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6344.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6345.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6346.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6347.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6350.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6351.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6352.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6356.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6357.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 5,
+    "preserved_candidates": 6,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 1,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6358.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6361.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6364.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6365.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 5,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6371.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 3,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6372.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6373.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6375.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6376.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6377.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6378.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6381.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6384.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6388.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5
+    }
+  },
+  {
+    "image_id": "IMG_6389.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6391.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6396.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6397.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6401.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6402.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6403.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6410.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6415.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 3,
+    "preserved_candidates": 3,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6416.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6421.jpg",
+    "gt_instances": 8,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 4
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6422.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6426.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 4
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 4
+    }
+  },
+  {
+    "image_id": "IMG_6429.jpg",
+    "gt_instances": 8,
+    "dedup_candidates": 5,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 4
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 4
+    }
+  },
+  {
+    "image_id": "IMG_6433.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6434.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6437.jpg",
+    "gt_instances": 8,
+    "dedup_candidates": 3,
+    "preserved_candidates": 3,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 5
+    },
+    "source_item_preserving": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 5
+    }
+  },
+  {
+    "image_id": "IMG_6438.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6446.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6449.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6450.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6451.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6454.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6455.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6457.jpg",
+    "gt_instances": 6,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6464.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6467.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6468.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6469.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6475.jpg",
+    "gt_instances": 6,
+    "dedup_candidates": 3,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 4
+    },
+    "source_item_preserving": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6476.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6486.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6489.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6490.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6491.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6495.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6496.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6497.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6510.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6511.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6515.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6516.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6527.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6528.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6529.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6532.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6533.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6545.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6546.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6551.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6552.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6566.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6567.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6570.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6571.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6577.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6578.jpg",
+    "gt_instances": 6,
+    "dedup_candidates": 4,
+    "preserved_candidates": 6,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6580.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6581.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6585.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6587.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6588.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6589.jpg",
+    "gt_instances": 10,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 6
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 5
+    }
+  },
+  {
+    "image_id": "IMG_6590.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6597.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6598.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 5,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6599.jpg",
+    "gt_instances": 6,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6603.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6604.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6608.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6609.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6610.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6622.jpg",
+    "gt_instances": 6,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 6
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 6
+    }
+  },
+  {
+    "image_id": "IMG_6624.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6625.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6626.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6629.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6630.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6632.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6639.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6640.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6641.jpg",
+    "gt_instances": 10,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 3,
+      "fn": 9
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 3,
+      "fn": 9
+    }
+  },
+  {
+    "image_id": "IMG_6642.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6646.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6647.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6649.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6650.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6651.jpg",
+    "gt_instances": 6,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6652.jpg",
+    "gt_instances": 8,
+    "dedup_candidates": 3,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 5
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 4
+    }
+  },
+  {
+    "image_id": "IMG_6653.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6669.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6670.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6671.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6672.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6675.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6676.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 3,
+    "preserved_candidates": 3,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 2,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 2,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6677.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 5,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6693.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6694.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6695.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6696.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6700.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 2,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 2,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6702.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 3,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6717.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6718.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6719.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6720.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6721.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6725.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6726.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6727.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6728.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6736.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6737.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 3,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6738.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6739.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 5,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6743.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6744.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6748.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6749.jpg",
+    "gt_instances": 8,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 4
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6750.jpg",
+    "gt_instances": 8,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 4
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6751.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6759.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6760.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6761.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6762.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6763.jpg",
+    "gt_instances": 8,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 4
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6767.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6768.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6773.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6774.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6775.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6776.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 5,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6777.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6783.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 5,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6784.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6785.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 7,
+    "preserved_candidates": 8,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 4,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 3,
+      "fp": 5,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6786.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 7,
+    "preserved_candidates": 8,
+    "archived_global_dedup": {
+      "tp": 5,
+      "fp": 2,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 3,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6788.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6789.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6790.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6791.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6795.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6796.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6797.jpg",
+    "gt_instances": 8,
+    "dedup_candidates": 6,
+    "preserved_candidates": 6,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 2,
+      "fn": 4
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 2,
+      "fn": 4
+    }
+  },
+  {
+    "image_id": "IMG_6798.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6799.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6800.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 5
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 5
+    }
+  },
+  {
+    "image_id": "IMG_6806.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6807.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6808.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 4,
+    "preserved_candidates": 6,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6811.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6812.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6813.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6817.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6818.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6819.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 5,
+    "preserved_candidates": 7,
+    "archived_global_dedup": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6820.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6821.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6827.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6828.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6833.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6834.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6835.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6837.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 3,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 4
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6839.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6847.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6848.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 3,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6849.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 5,
+    "preserved_candidates": 7,
+    "archived_global_dedup": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6850.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6853.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6855.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6860.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 6,
+    "preserved_candidates": 8,
+    "archived_global_dedup": {
+      "tp": 5,
+      "fp": 1,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 7,
+      "fp": 1,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6862.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6863.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6864.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 3,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6871.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 3,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 3,
+      "fn": 5
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 3,
+      "fn": 5
+    }
+  },
+  {
+    "image_id": "IMG_6872.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 3,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6874.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6875.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6878.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6883.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6884.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6885.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 5,
+    "preserved_candidates": 7,
+    "archived_global_dedup": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6886.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6887.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6888.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5
+    }
+  },
+  {
+    "image_id": "IMG_6894.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6895.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6896.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 3,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6897.jpg",
+    "gt_instances": 8,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 4
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6902.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6903.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6904.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6906.jpg",
+    "gt_instances": 8,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 4
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6909.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6910.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 3,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6916.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6917.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6918.jpg",
+    "gt_instances": 6,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6920.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6921.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6922.jpg",
+    "gt_instances": 3,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6923.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6924.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6928.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 0,
+    "preserved_candidates": 0,
+    "archived_global_dedup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6929.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6930.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 5,
+    "preserved_candidates": 7,
+    "archived_global_dedup": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6931.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 2,
+    "preserved_candidates": 2,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 6
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 6
+    }
+  },
+  {
+    "image_id": "IMG_6932.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6933.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 3,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    },
+    "source_item_preserving": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  {
+    "image_id": "IMG_6934.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 3,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6939.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 4,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6940.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 3,
+    "preserved_candidates": 3,
+    "archived_global_dedup": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6942.jpg",
+    "gt_instances": 5,
+    "dedup_candidates": 5,
+    "preserved_candidates": 5,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6943.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6947.jpg",
+    "gt_instances": 1,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  {
+    "image_id": "IMG_6949.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6954.jpg",
+    "gt_instances": 2,
+    "dedup_candidates": 1,
+    "preserved_candidates": 1,
+    "archived_global_dedup": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "source_item_preserving": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  {
+    "image_id": "IMG_6955.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 4,
+    "preserved_candidates": 4,
+    "archived_global_dedup": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3
+    },
+    "source_item_preserving": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  {
+    "image_id": "IMG_6956.jpg",
+    "gt_instances": 7,
+    "dedup_candidates": 3,
+    "preserved_candidates": 3,
+    "archived_global_dedup": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 4
+    },
+    "source_item_preserving": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 4
+    }
+  }
+]

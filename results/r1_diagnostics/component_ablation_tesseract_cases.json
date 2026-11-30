@@ -1,0 +1,590 @@
+[
+  {
+    "image": "IMG_6286.jpg",
+    "variant": "full",
+    "ocr_lines": [
+      "manuractured 1 OS",
+      "ND\u00ae\u00a9",
+      "MATERNAL [contrat] 2",
+      "mss5025 8874MS",
+      "3ximi  %3 2028-03-28",
+      "{@1) 05055273207392, \u00ae Cc \u20ac",
+      "(10) 8874MS,",
+      "= 17), 280328",
+      "roi naa (0) 20 0442 2413 Franc 1440) 28 0445 2912"
+    ]
+  },
+  {
+    "image": "IMG_6286.jpg",
+    "variant": "clahe",
+    "ocr_lines": [
+      "RANDOX L sggonaTones LTo.",
+      "ane cram alors",
+      "Seer Contd xingaor",
+      "Randox Teoranta Meermore",
+      "RANDOX Ct",
+      "MATERNAL [CONTROL] 20\u00b0 2209s fete!",
+      "\\REF] MSS5025 8874MS Cy Dae",
+      "ae <",
+      "3ximi  \u00a73 2028-03-28",
+      "x (01) 05055275207392",
+      "So) 8874S & ce ge",
+      "= (17): 280328 (vp) 2797 Eh",
+      "to 4a (0) 28.9442 2413 Fax: +44(.0) 20 9445 7912"
+    ]
+  },
+  {
+    "image": "IMG_6286.jpg",
+    "variant": "bilateral",
+    "ocr_lines": [
+      "-RANDOX",
+      "| MATERNAL [controul",
+      "\\REF] MSS5025 8874MS Ci] 2 ape",
+      "3ximi 3 2028-03-28",
+      "ae (@1) 05055273207392",
+      "Go eevane &ce Se",
+      "280328 Gye] 2797",
+      "i)",
+      "roi naa (0) 20.0442 2413 Fax 144 (0) 28 0449 2912",
+      "(EEIREE] Randex Tooranen Meenmore,",
+      "2 ungiow, Donegal",
+      "Paro o6, ireland"
+    ]
+  },
+  {
+    "image": "IMG_6286.jpg",
+    "variant": "unsharp",
+    "ocr_lines": [
+      "Manuractured 1 OS",
+      "MATERNAL [ontrot] 2",
+      "Mss5025 8874MS",
+      "3x1mi 3 2028-03-28",
+      "(01) 05055278207392 \u00ae CE",
+      "(40) 8874MS",
+      "= = 17) 280328",
+      "wel eas (0)20.0482 2419 Fax 144 (0) 20 0440 2912"
+    ]
+  },
+  {
+    "image": "IMG_6721.jpg",
+    "variant": "full",
+    "ocr_lines": []
+  },
+  {
+    "image": "IMG_6721.jpg",
+    "variant": "clahe",
+    "ocr_lines": []
+  },
+  {
+    "image": "IMG_6721.jpg",
+    "variant": "bilateral",
+    "ocr_lines": [
+      "be Se.",
+      "RANDOX"
+    ]
+  },
+  {
+    "image": "IMG_6721.jpg",
+    "variant": "unsharp",
+    "ocr_lines": [
+      "* a A eee",
+      "RANDO\u2122"
+    ]
+  },
+  {
+    "image": "IMG_6872.jpg",
+    "variant": "full",
+    "ocr_lines": [
+      "R ae",
+      "G5023 431CG",
+      "12x1mi_ $2 2027-07-28",
+      "wv: (01) 0505575207664",
+      "und Davenistser",
+      "iy actor,"
+    ]
+  },
+  {
+    "image": "IMG_6872.jpg",
+    "variant": "clahe",
+    "ocr_lines": [
+      "sox waponaronies",
+      "i ts nie"
+    ]
+  },
+  {
+    "image": "IMG_6872.jpg",
+    "variant": "bilateral",
+    "ocr_lines": [
+      "anion LABORATORIES \u00a372.",
+      "Bien mend",
+      "Cian any ati,",
+      "Sgt ined Rinasom",
+      "i me ogg",
+      "roan Sato"
+    ]
+  },
+  {
+    "image": "IMG_6872.jpg",
+    "variant": "unsharp",
+    "ocr_lines": [
+      "|",
+      "semper ipgomnrores",
+      "all Eas hem",
+      "di",
+      "a}"
+    ]
+  },
+  {
+    "image": "IMG_6610.jpg",
+    "variant": "full",
+    "ocr_lines": [
+      "Sain cael",
+      "| \u2018Dungioe, Donegal,",
+      "IA PREMIUM PLUS 3",
+      "|",
+      "] 103141 [2] 2464EC eT) Wien",
+      "} 42x5mli $3 2027-09-28 ~ Lol 7",
+      "|",
+      "| ee on ososszrseorze GH CE Bis",
+      "| EE (10) 2464eC 2787",
+      "ie nme (io)",
+      "ACUSERA @"
+    ]
+  },
+  {
+    "image": "IMG_6610.jpg",
+    "variant": "clahe",
+    "ocr_lines": [
+      "QUALITY CONTROL",
+      "1A PREMIUM PLUS 3",
+      "1a3111 2464EC",
+      "42x5mi $3 2027-09-28 a"
+    ]
+  },
+  {
+    "image": "IMG_6610.jpg",
+    "variant": "bilateral",
+    "ocr_lines": [
+      "eo",
+      "C",
+      "Teorants, Meenmore,",
+      "1A PREMIUM PLUS 3",
+      "[conTROL)",
+      "103111 [2T] 2464EC oC",
+      "42x 5m! \u00a73 2027-09-28 Ela ie",
+      "se geen SSS gee",
+      "(10) 24646C 2767,",
+      "a (17) 270928 (oe) eh",
+      "ACUSERA @"
+    ]
+  },
+  {
+    "image": "IMG_6610.jpg",
+    "variant": "unsharp",
+    "ocr_lines": [
+      "eo",
+      "ee",
+      "[EETREP] Randox Teoranta, Meenmore,",
+      "Donegal,",
+      "FB4 TVO6, Ireland",
+      "1A PREMIUM PLUS 3",
+      "193111 [21 2464EC eC",
+      "42x 5ml \u00a73 2027-09-28 Ca rod",
+      "se nage S&S",
+      "He U7 zroeze",
+      "-ACUSERA @ @"
+    ]
+  },
+  {
+    "image": "IMG_6314.jpg",
+    "variant": "full",
+    "ocr_lines": [
+      "FY PRECAUTIONS AND WARNINGS",
+      "pipette by mouth, Exercise the normal precautions required for handling",
+      "reapers.",
+      "Stay war 3s Included onthe product bel",
+      "Bra Shee ae able a reqs ~*~",
+      "\u2018must be used only for che purpose Intended",
+      "sborseory personnel ander speropriat laboratory condilons.",
+      "of age co heb phase conat Rando Laboratories Technla",
+      "MsSS5024 [tot] 8797MS",
+      "3x4ml 3 2027-10-28"
+    ]
+  },
+  {
+    "image": "IMG_6314.jpg",
+    "variant": "clahe",
+    "ocr_lines": [
+      "a",
+      "RA ND@X",
+      "1 a et cry",
+      "{ETY PRECAUTIONS AND WARNINGS",
+      "Saree pipes By mou perma",
+      "AFET pecs by mouth. Exercise the normal precautions required for handing",
+      "tory Feagents",
+      "Be ring gbel included on he produce bes",
+      "bes",
+      "Fe el estan renee",
+      "ear eetents",
+      "Tiuhted laboratory personel, Under sppropriste laboratory ca",
+      "event of damage to the kit, contact Randox stories ap",
+      "nero nn os tox Lares Tid",
+      "SS PETITE ccseveerondoncom",
+      "BE, seatemnramvsnangan ind Dette oa",
+      "Sacer Rr",
+      "cea? \u2018waar",
+      "\u2018Bese em! Search |",
+      "RHEITSS f",
+      "\u2014",
+      "TORIES LTD.",
+      "RANDOX 23",
+      "MATERNAL [conmtrou] Poe Tee retana",
+      "Mss5024 8797MS Ca] i] ef oo",
+      "3x4ml & 2027-10-28 &",
+      "(1) 05055275207385 & iq \u20ac. ae",
+      "[oy",
+      "conde",
+      "\u201cTol: +44 (0) 28 9442 2419,"
+    ]
+  },
+  {
+    "image": "IMG_6314.jpg",
+    "variant": "bilateral",
+    "ocr_lines": [
+      "RAI",
+      "MATERNAL [conmrou]",
+      "(REF mss5024 [for] 8797MS-",
+      "3x4ml {3 2027-10-28",
+      "(Ge) 2797",
+      "ID ia (0) 29 9442 2413 Fax: +44 (0) 20.9645 2912,"
+    ]
+  },
+  {
+    "image": "IMG_6314.jpg",
+    "variant": "unsharp",
+    "ocr_lines": [
+      "MATERNAL [Conrrou]",
+      "mss5024 [et] 8797MS",
+      "oe",
+      "TD un (0) 28 9442 2413 Fe +44 (0) 28.9648 2912"
+    ]
+  },
+  {
+    "image": "IMG_6939.jpg",
+    "variant": "full",
+    "ocr_lines": [
+      "RANDOX LABORATORIES LTO.",
+      "RANI Dox 38 Olamond Road,",
+      "[ecRer\u2019 Meenmore, Stas ad United Kingdom",
+      "Teoranta,",
+      "Ear Bones",
+      "= = = =  CoaG{conreo) 1",
+      "c",
+      "= = oe = (REF) CG5021 430CG warnanse elf",
+      "| 12x 1ml 3) 2027-07-28",
+      "ey wets (Ta BS Ce SIRE",
+      "a, os _ _ poms 7",
+      "(19) sro @ (0) fal ie",
+      "a Cd Cd a =",
+      "o o oe eS C"
+    ]
+  },
+  {
+    "image": "IMG_6939.jpg",
+    "variant": "clahe",
+    "ocr_lines": [
+      "RANDOX LABORATORIES LTD.",
+      "RANDOXx a ee",
+      "COAG [eomTnoU 1 D |",
+      "(REF) c@5021 430CG ee as |",
+      "12x 1ml 2027-07-28 \u2014 _-= _-",
+      "ce SRE",
+      "383% (01) 05055273207620 UK",
+      "(10) 43006 cA",
+      "Gn zor ao & (0) [sl > ~",
+      "Tot +44 (0) 28 94422412 Fax +44 (0) 28 0445 2912"
+    ]
+  },
+  {
+    "image": "IMG_6939.jpg",
+    "variant": "bilateral",
+    "ocr_lines": [
+      "RANDOX LABORATORIES LTD,",
+      "RANDO\u00a9X rami, County An",
+      "[ec] REP) \u2018Meenmore, [Brus 4a United Kingdom",
+      "Bungle Donegal",
+      "Pa \u00a5v06, ireland",
+      "-\u2014 = = 4 COAG [covreot) 1 :",
+      "o- {REF] CG5021 [Lor]| 430cG Ber nt",
+      "12x 1ml be 2027-07-28 +",
+      "UK CE OFAO}",
+      "= = = AS) Sonera [ij ce",
+      "| races Gh [v0] [al",
+      "(7) 270728",
+      "Tol: +44 (0) 28 9442 2419 Faxc 444 (0) 28 9448 2912"
+    ]
+  },
+  {
+    "image": "IMG_6939.jpg",
+    "variant": "unsharp",
+    "ocr_lines": [
+      "RANDOX LABORATORIES LTO.",
+      "RANDO\u00a9Xx pecans",
+      "TMeenmare, ano Aree",
+      "[ec[ ren] Rendexteoranta Bras 4d Unned Kinga",
+      "- - = 5 congienmo1 <> ."
+    ]
+  },
+  {
+    "image": "IMG_6807.jpg",
+    "variant": "full",
+    "ocr_lines": [
+      "ee",
+      "RANDOX 233.\u201d",
+      "oe",
+      "oe acre] ees ey ov",
+      "LPD [eontroe] 3 a",
+      "im = WED tes) (IED). [-",
+      "a Sx3mi Gy 2027-04-28 imam O\u00b0",
+      "a] = UK",
+      "(\u00a9 osogsa7sz06179 cA CE niger",
+      "7) 270426 @ Cer) cote",
+      "a Tek +44 (0) 20 94422413 Fax +44 (0) 26 9445 2012"
+    ]
+  },
+  {
+    "image": "IMG_6807.jpg",
+    "variant": "clahe",
+    "ocr_lines": [
+      "RANOOK LABORATORIES LTO.",
+      "2 o RANDeSx< Mall 5 Ee in {4",
+      "5 LPD[contror] 3 = bife mca",
+      "eer) LE2669 (oY) sosscH RE",
+      "SE (09 easzro70 LE CE mem",
+      ") ; Eee 8 ee ce) ae"
+    ]
+  },
+  {
+    "image": "IMG_6807.jpg",
+    "variant": "bilateral",
+    "ocr_lines": [
+      "LPD[contror] 3 =",
+      "aC",
+      "ee",
+      "BE (a) Sesser\u201d eB CE age",
+      "fe 7 Sroaze S BS",
+      "Tel +44 (0) 209442 2419 Fax. +44(0) 28 9445 2912",
+      "@ Fe ewer overs",
+      "eee eae",
+      "oe"
+    ]
+  },
+  {
+    "image": "IMG_6807.jpg",
+    "variant": "unsharp",
+    "ocr_lines": [
+      "ERD icontmee 3",
+      "Lezs6s [SF] sosscH",
+      "Sx3ml fy 2027-04-28",
+      "ee uk",
+      "(\u00a9 osossavs206179 PERCE age",
+      "&) Zoe & Geo] Bie",
+      "Tel +44 (0) 2894422419 Fax +44( 0) 28.9445 2912"
+    ]
+  },
+  {
+    "image": "IMG_6510.jpg",
+    "variant": "full",
+    "ocr_lines": []
+  },
+  {
+    "image": "IMG_6510.jpg",
+    "variant": "clahe",
+    "ocr_lines": []
+  },
+  {
+    "image": "IMG_6510.jpg",
+    "variant": "bilateral",
+    "ocr_lines": []
+  },
+  {
+    "image": "IMG_6510.jpg",
+    "variant": "unsharp",
+    "ocr_lines": []
+  },
+  {
+    "image": "IMG_6902.jpg",
+    "variant": "full",
+    "ocr_lines": []
+  },
+  {
+    "image": "IMG_6902.jpg",
+    "variant": "clahe",
+    "ocr_lines": []
+  },
+  {
+    "image": "IMG_6902.jpg",
+    "variant": "bilateral",
+    "ocr_lines": []
+  },
+  {
+    "image": "IMG_6902.jpg",
+    "variant": "unsharp",
+    "ocr_lines": []
+  },
+  {
+    "image": "IMG_6416.jpg",
+    "variant": "full",
+    "ocr_lines": []
+  },
+  {
+    "image": "IMG_6416.jpg",
+    "variant": "clahe",
+    "ocr_lines": []
+  },
+  {
+    "image": "IMG_6416.jpg",
+    "variant": "bilateral",
+    "ocr_lines": []
+  },
+  {
+    "image": "IMG_6416.jpg",
+    "variant": "unsharp",
+    "ocr_lines": []
+  },
+  {
+    "image": "IMG_6694.jpg",
+    "variant": "full",
+    "ocr_lines": []
+  },
+  {
+    "image": "IMG_6694.jpg",
+    "variant": "clahe",
+    "ocr_lines": [
+      "Ay oO",
+      "x q oss oo",
+      "Vee",
+      "a = > Masy (comms) = :",
+      "os _> SHEIS32 for] 1 _ = \u2014_",
+      "<->",
+      "co"
+    ]
+  },
+  {
+    "image": "IMG_6694.jpg",
+    "variant": "bilateral",
+    "ocr_lines": []
+  },
+  {
+    "image": "IMG_6694.jpg",
+    "variant": "unsharp",
+    "ocr_lines": [
+      "[ Contos)",
+      "tor] 1",
+      "A",
+      "HE1532",
+      "~",
+      "_ \u201casy",
+      "+"
+    ]
+  },
+  {
+    "image": "IMG_6331.jpg",
+    "variant": "full",
+    "ocr_lines": [
+      "Ten trang thi\u00e9t bj y t\u00e9: Vat ligu ki\u00e9m sodt x\u00e9t nghigm",
+      "Qjnh lung 54 th\u00e9ng s6 x\u00e9t nghigm mi\u00e9n dich 3 mirc ndng 46",
+      "\u2018Ching losi: Immunoassay Premium Plus - Level 1 (1A Premium Plus 1)",
+      "Ma san phim: 143109",
+      "Quy ech d\u00e9ng g\u00e9i: 12 x5 mL",
+      "ign six dung: Xem tr\u00e9n nhan 6c",
+      "\u2018$6 16 sin xuit: Xem tr\u00e9n nbn abe",
+      "Nhi\u00e9t \u20ac9 bio quan: 2\u00b0C\u2014 8\u00b0C",
+      "\u2018$6 cong bb: 240000753/PCBB-HCM",
+      "\u2018Chi 20 bara s6 cOng bb: Cong ty TNHH Trang Thi\u00e9t Bl Y T\u00e9 Trin Danh",
+      "ia chi: Sb 14, Dutmg s6 36, P. Tan Quy, Quin 7, Tp. Hd Chi Minh",
+      "Dien thosi: 028 22 536 106/ Fax: 028 22 536 107",
+      "Tang sin xuft/ Chi sd bi thi\u00e9t bi y t6: Randox Laboratories Ltd",
+      "\u2018ja chi: 55 Diamond Road, Crumlin, County Antrim,",
+      "Xubs xi: Vuong qu\u00e9c Anh",
+      "BT 29 4QY, United Kingdom",
+      "Hu\u00e9ng din six dung, c\u00e9nh bio th\u00e9n trong:",
+      "\u2018Tra cna th6ng tin tai hips RE"
+    ]
+  },
+  {
+    "image": "IMG_6331.jpg",
+    "variant": "clahe",
+    "ocr_lines": [
+      "Ten trang thi\u00e9t bi y t\u00e9: Vattigu",
+      "djnh hong $4 thing s\u00e9 x\u00e9t nghi\u00e9m mign dich 3 mirc ndng a6",
+      "\u2018Ching logi: Immunoassay Premium Plus - Level 1 (LA Premium Plus 1)",
+      "\u2018Ma san phim: TA3109",
+      "Quy cach d\u00e9ng g6i: 12 x 5 mL",
+      "\u2018Hoan sis dyng: Kem tr\u00e9n nhan g6e",
+      "\u2018$6 16 san xudt: Xem tr\u00e9n nin gbe",
+      "Nhigt 49 bio quan: 2\u00b0C - 89\u00b0C",
+      "\u2018$6 cong b\u00e9: 240000753/PCBB-HCM",
+      "\u2018Chi od hina 96 cong bd: Cong ty TNHH Trang Thi\u00e9t Bj \u00a5 T\u00e9 Trin Dank",
+      "\u2018Dia chi: $6 14, Dudng 36 36, P. Tin Quy, Quin 7, Tp. 6 Chi Minh",
+      "\u2018Dign thogi: 028 22 $36 106/ Fax: 028 22 536 107",
+      "Tang sin xubt/ Chi sd hou thi\u00e9t bi y t&: Randox Laboratories Ltd",
+      "Die chi: 55 Diamond Road, Crumlin, County Antrim, BT 29 4QY, United Kingdom",
+      "Xubt xin: Vaong qu\u00e9e Anh",
+      "Hu\u00e9ng din sir dyng, enh bio th\u00e9n trong:",
+      "\u2018Tra cima th6ng tin toi http:/Admedical.vp/shi-tict-san-phamvrandox-269 hind"
+    ]
+  },
+  {
+    "image": "IMG_6331.jpg",
+    "variant": "bilateral",
+    "ocr_lines": [
+      "Ten trang thi\u00e9t bi y t\u00e9: VGt liga ki\u00e9m sodt x\u00e9t nghigm",
+      "| djnh tong 54 thong s6 x\u00e9t nghigm mi\u00e9n dich 3 mire ndng 46",
+      "| Ching logi: Immunoassay Premium Plus - Level 1 (A Premium Plus 1)",
+      "\u2018Ma sin phim: 143109",
+      "Quy c\u00e9ch d\u00e9ng g\u00e9i: 12x 5 mL",
+      "\u2018ign six dung: Xem tr\u00e9n nhan 6c",
+      "\u2018$6 16 sin xuit: Xem tr\u00e9n nhfin g6e",
+      "| -ANhi\u00e9t ap bio quan: 2\u00b0C\u2014 s'c",
+      "\u2018$6 cong bd: 240000753/PCBB-HCM.",
+      "\\ Chm s\u00e9 him sf cong bd: Cong ty TNHH Trang Thi\u00e9t Bj \u00a5 T\u00e9 Tran Danh",
+      "| Dia chi: S6 14, Dung 66 36, P. Tan Quy,",
+      "Quiia 7, Tp. H\u00e9 Chi Minh",
+      "Dign thai: 028 22 536 106/ Fax: 028 22 536 107",
+      "\u2018ising sin xuft/ Chi 96 bow",
+      "thidt bi y t\u00e9: Randox Laboratories Ltd",
+      "ia chi: 55 Diamond Road, Crumlis",
+      "| -Xulit xi: Varong qu\u00e9e Anh",
+      "in, County Antrim, BT 29 4QY, United Kingdom",
+      "Hu\u00e9ng alin six dung, c\u00e9nh b\u00e9o than trong:",
+      "\u2018Tro cins th6ng tin tai hp s"
+    ]
+  },
+  {
+    "image": "IMG_6331.jpg",
+    "variant": "unsharp",
+    "ocr_lines": [
+      "\u2018Ten trang thi\u00e9t bj y t\u00e9: Vat ligu ki\u00e9m sot x\u00e9t nghigm",
+      "inh hurgng 54 th\u00e9ng s\u00e9 x\u00e9t nghigm mign dich 3 mire ndng 46",
+      "\u2018Ching logi: Immunoassay Premium Plus - Level 1 (LA Premium Plus 1)",
+      "Ma sn phim: 143109",
+      "Quy each d\u00e9ng g6i: 12 x 5 mL",
+      "\u2018Han six dyng: Kem tr\u00e9n nhan g6c",
+      "\u2018$6 16 san xuit: Xem tr\u00e9n niin gbe",
+      "Nhigt a9 bio quin: 2\u00b0C\u2014 8\u00b0C",
+      "\u2018$6 cong b\u00e9: 240000753/PCBB-HCM",
+      "\u2018Chai sa hii 96 cng bb: Cong ty TNHH Trang Thi\u00e9t Bj \u00a5 T\u00e9Trin Danh",
+      "Dia chi: S\u00e9 14, Duimg s6 36, P. Tan Quy,",
+      "Dign thosi: 028 22 536 106/F:",
+      "Quin 7, Tp. H\u00e9 Chi Minh",
+      "128 22 $36 107",
+      "Vang sin xult/ Cho s\u00e9 hi thi\u00e9t bi y \u00ab6: Randox Laboratories Ltd",
+      "\u2018ja chi: 55 Diamond Road, Crumlin, County Antrim,",
+      "Xubt xi: Vuong qu\u00e9c Anh",
+      "BT 29 4QY, United Kingdom",
+      "Hu\u00e9ng din ai dung, c\u00e9nh bio thin trong",
+      "\u2018Fra ciru thong tin tai Lup i"
+    ]
+  }
+]

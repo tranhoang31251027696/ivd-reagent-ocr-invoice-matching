@@ -1,0 +1,8 @@
+# Recorded principal dependencies, not a transitive lock; optical reruns also need model files.
+numpy==1.26.4
+opencv-python==4.6.0.66
+paddleocr==3.3.3
+paddlepaddle==3.2.0
+easyocr==1.7.2
+pytesseract==0.3.13
+torch==2.2.2+cpu

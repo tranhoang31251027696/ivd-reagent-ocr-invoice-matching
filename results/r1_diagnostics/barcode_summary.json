@@ -1,0 +1,11 @@
+{
+  "images": 275,
+  "images_decoded": 134,
+  "symbols": 220,
+  "formats": {
+    "QR Code": 98,
+    "Data Matrix": 122
+  },
+  "decoder": "3.2.0",
+  "input": "Uncropped original selected 275 physical images; no learned enhancement; rotation/downscale/inversion enabled"
+}

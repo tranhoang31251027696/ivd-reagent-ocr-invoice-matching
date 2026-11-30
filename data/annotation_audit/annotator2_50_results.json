@@ -1,0 +1,1381 @@
+{
+  "exported_at": "2026-11-25T15:52:04.720Z",
+  "total_images": 50,
+  "annotations": [
+    {
+      "image_id": "IMG_2.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "HN1530",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "1811UN",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2029-04-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "1811UN",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "290428",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_12.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "PS2682",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "734LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-08-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "734LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "270828",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_13.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "PS2682",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "734LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-08-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "734LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "270828",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_14.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "PS2682",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "734LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-08-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "734LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "270828",
+          "unreadable": false
+        },
+        {
+          "box_id": 6,
+          "text": "PS2682",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_16.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "PS2682",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "734LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-08-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "734LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "270828",
+          "unreadable": false
+        },
+        {
+          "box_id": 6,
+          "text": "2027-08",
+          "unreadable": false
+        },
+        {
+          "box_id": 7,
+          "text": "734LPC",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_17.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "PS2682",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "734LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-08-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "734LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "270828",
+          "unreadable": false
+        },
+        {
+          "box_id": 6,
+          "text": "734LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 7,
+          "text": "2027-08",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_24.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "MSS5024",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "8797MS",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-10",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_25.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "IA3109",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "2543EC",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2028-07-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "2543EC",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "280728",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_27.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "IA3109",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "IA3109",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_40.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "MSS5024",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "8872MS",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2028-03-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "8872MS",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "280328",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_41.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "MSS5024",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "8872MS",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2028-03-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "8872MS",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "280328",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_45.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "LE2662",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "3066CH",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-03-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "3066CH",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "270328",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_48.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "LE2662",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_53.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "UC 5033",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "1379UC",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2026-11-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "1379UC",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "261128",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_56.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "UC 5033",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "1379UC",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2026-11-28",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_58.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "UC5033",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "1379UC",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2026-11",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_68.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "UC 5034",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "1380UC",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2026-05-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "1380UC",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "260528",
+          "unreadable": false
+        },
+        {
+          "box_id": 6,
+          "text": "UC5034",
+          "unreadable": false
+        },
+        {
+          "box_id": 7,
+          "text": "1380UC",
+          "unreadable": false
+        },
+        {
+          "box_id": 8,
+          "text": "2026-05",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_72.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "IA3110",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "2463EC",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-09-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "2463EC",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "270928",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_87.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "IA3110",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "2527EC",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-11",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_88.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "2527EC",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "2027-11",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_89.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "2527EC",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "2027-11",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_92.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "AU2352",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "1429UC",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2029-10-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "1429UC",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "291028",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_98.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "AU 2353",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "1434UC",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2029-10",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_102.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "AU 2352",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "1395UC",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2029-05",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_109.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "PS2683",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "735LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-08-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "735LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "270828",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_112.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "PS2683",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_113.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "735LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "2027-08",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_115.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "735LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "2027-08",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_118.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "MSS5025",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "8627MS",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-02-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "8627MS",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "270228",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_120.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "MSS5025",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "8627MS",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-02-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "8627MS",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "270228",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_126.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "IA3111",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "2464EC",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-09-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "2464EC",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "270928",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_138.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "LE2661",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "3148CH",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-10",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_141.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "LE2661",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_151.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "HE1532",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "1439UE",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2028-11-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "1439UE",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "281128",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_155.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "1439UE",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "2028-11",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_179.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "MSS5026",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "8801MS",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-10-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "8801MS",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "271028",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_187.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "LE2663",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "3150CH",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-10-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "3150CH",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "271028",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_195.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "3150CH",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "2027-10",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_196.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "3150CH",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "2027-10",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_207.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "3068CH",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "2027-04",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_208.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "3068CH",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "2027-04",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_215.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "CG 5023",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "422CG",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2026-10-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "422CG",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "261028",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_217.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "CG5023",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "422CG",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2026-10",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_223.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "CG5022",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "426CG",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-05-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "426CG",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "2027-05",
+          "unreadable": false
+        },
+        {
+          "box_id": 6,
+          "text": "426CG",
+          "unreadable": false
+        },
+        {
+          "box_id": 7,
+          "text": "270528",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_230.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "CG5023",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "431CG",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-07-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "431CG",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "270728",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_249.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "LE2661",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "3097CH",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2026-10-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "3097CH",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "261028",
+          "unreadable": false
+        },
+        {
+          "box_id": 6,
+          "text": "LE2661",
+          "unreadable": false
+        },
+        {
+          "box_id": 7,
+          "text": "3097CH",
+          "unreadable": false
+        },
+        {
+          "box_id": 8,
+          "text": "2026-10",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_254.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "736LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "PS2684",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "736LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "2027-08-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "736LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 6,
+          "text": "270828",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_259.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "736LPC",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "2027-08",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_267.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "CG5021",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "430CG",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "2027-07-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "430CG",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "270728",
+          "unreadable": false
+        }
+      ]
+    },
+    {
+      "image_id": "IMG_270.jpg",
+      "missing_other": false,
+      "note": "",
+      "boxes": [
+        {
+          "box_id": 1,
+          "text": "430CG",
+          "unreadable": false
+        },
+        {
+          "box_id": 2,
+          "text": "2027-07",
+          "unreadable": false
+        },
+        {
+          "box_id": 3,
+          "text": "CG5021",
+          "unreadable": false
+        },
+        {
+          "box_id": 4,
+          "text": "430CG",
+          "unreadable": false
+        },
+        {
+          "box_id": 5,
+          "text": "2027-07-28",
+          "unreadable": false
+        },
+        {
+          "box_id": 6,
+          "text": "430CG",
+          "unreadable": false
+        },
+        {
+          "box_id": 7,
+          "text": "270728",
+          "unreadable": false
+        }
+      ]
+    }
+  ]
+}

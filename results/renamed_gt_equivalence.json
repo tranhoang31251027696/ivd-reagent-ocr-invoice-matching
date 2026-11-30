@@ -1,0 +1,75 @@
+{
+  "image_ids": 275,
+  "reference_instances": 1098,
+  "semantic_gt_identical_after_mapping": true,
+  "engines": {
+    "paddleocr_server": {
+      "archived_ids": {
+        "tp": 736,
+        "fp": 30,
+        "fn": 362
+      },
+      "public_ids": {
+        "tp": 736,
+        "fp": 30,
+        "fn": 362
+      },
+      "delta": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "paddleocr_mobile": {
+      "archived_ids": {
+        "tp": 645,
+        "fp": 17,
+        "fn": 453
+      },
+      "public_ids": {
+        "tp": 645,
+        "fp": 17,
+        "fn": 453
+      },
+      "delta": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "easyocr": {
+      "archived_ids": {
+        "tp": 590,
+        "fp": 56,
+        "fn": 508
+      },
+      "public_ids": {
+        "tp": 590,
+        "fp": 56,
+        "fn": 508
+      },
+      "delta": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "tesseract": {
+      "archived_ids": {
+        "tp": 320,
+        "fp": 44,
+        "fn": 778
+      },
+      "public_ids": {
+        "tp": 320,
+        "fp": 44,
+        "fn": 778
+      },
+      "delta": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  }
+}
